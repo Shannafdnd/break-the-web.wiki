@@ -16,6 +16,7 @@ Ik heb deze website gebruikt: [https://www.toptal.com/designers/colorfilter](htt
 
 ## Muis/Trackpad
 Onderzoek of je een site nog wel goed kan bedienen als je geen muis of trackpad kan gebruiken.
+
 Tabbing werkt, de accesibility was dan ook 93%.
 
 ## JavaScript (volledig)
@@ -26,3 +27,5 @@ Helemaal leeg? Menu knoppen en links doen het nog wel, ookal kan je sommige niet
 
 ## Content/Ad blockers
 Onderzoek wat er gebeurt als content en/of ad blockers aan staan.
+
+Geen cookie instellingen.
